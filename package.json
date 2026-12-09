@@ -1,0 +1,10 @@
+{
+  "name": "parse5",
+  "type": "module",
+  "version": "8.1.1",
+  "license": "MIT",
+  "dependencies": {
+    "entities": "^9.0.0"
+  },
+  "main": "dist/index.js"
+}
